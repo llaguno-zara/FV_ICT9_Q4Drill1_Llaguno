@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4Practice1</title>
+</head>
+<style>
+    .row {
+        text-align: justify;
+        background-color: lightseagreen;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+</style>
+<body>
+    <h1>Javascript Conditional Statements</h1>
+    <!-- Hello -->
+    
+    <h2>Check Consumption Classification</h2>
+
+    <br>
+<div class="row">
+    <input id="kwh">
+    <button class="btn btn-info" onclick="checkKwh()">Consumption         Classification</button>
+
+    <script>
+        function checkKwh (){
+            var kWh = document.getElementById("kwh").value;
+
+            var A = "Lifeline Consumer";
+
+            var B = "Low Consumption";
+
+            var C = "Average Consumption";
+
+            var D = "High Consumption";
+
+            var E = "Very High Consumption";
+
+
+            if (isNaN(kWh) || kWh < 0) {
+                alert("Please assign a valid number.")
+            }
+
+            else if(kWh <=100){
+                alert(A + ": Discounted electricity rates");
+            }
+
+            else if(kWh <= 200){
+                alert(B + ": Normal residential rates");
+            }
+           
+            else if(kWh <= 300){
+                alert(C + ": Typical electricity usage");
+            }
+
+            else if(kWh <= 500){
+                alert(D + ": Higher electricity usage");
+            }
+
+            else{
+                alert(E + ": Heavy electricity users");
+            }
+        }
+    </script>
+    </div>
+</body>
+</html>
